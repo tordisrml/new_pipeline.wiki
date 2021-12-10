@@ -40,7 +40,7 @@ And another file with information about inseminations. One row for each insemina
 * Lactation
 
 ### Conformation data
-One data file, fixed width. Columns in datafile:
+One data file, fixed width. Conformation traits are judge on a linear scale from 1-9.  Columns in datafile:
 * ID
 * Judging date
 * Birth date
@@ -56,6 +56,21 @@ One data file, fixed width. Columns in datafile:
 * Malabratti
 * Staða hækla hlið
 * Staða hækla aftan
-* 
+* Klaufhalli
+* Júgurjafnvægi
+* Júgurfesta
+* Júgurband
+* Júgurdýpt
+* Spenagerð
+* Spenalengd
+* Spenaþykkt
+* Spenastaða
+* Spenaoddur
+* Mjaltir
+* Skap
+* Aukaspenar
+* Hæð
+* Herd
 
 ### Rank order data
+Data collected from Huppa, fixed width file. Mjaltaröð and Gæðaröð are the two traits collected from the datafile. 1)Mjaltaröð and 2)Gæðaröð are measured in Huppa where farmers are given a group of 5 1. lactation cows and rank them 1-5 in 1) milking order and 2)overall quiality of animal order. EBVs of Mjaltaröð are used in total index of animals. Gæðaröð is used to evaluate bulls and is not used in index. 
