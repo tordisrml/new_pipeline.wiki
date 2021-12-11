@@ -11,6 +11,7 @@ An animal-model is used in all traits. Phantom group parents are used. Inbreedin
 
 ## Milk yield
 Breeding value estimation for all yield traits are based on research by Jón Hjalti Eiríksson. Read more about it [here](https://ias.is/wp-content/uploads/2019/03/IAS-2019-1-JHEiriksson_ASigurdsson_GJohannesson_EEythorsdottir-002.pdf) and [here ](https://ias.is/wp-content/uploads/2019/09/IAS-2019-4-JEiriksson_ASigurdsson_GJohannesson_EEythors_31-41.pdf).
+A random regression (RR) test-day model is used for all yield traits. 
 
 Data used is _tdm1.dat_. Columns in data are:
 * Code ID
@@ -23,7 +24,12 @@ Data used is _tdm1.dat_. Columns in data are:
 * LP3
 * LP4
 * Wilmink
-* Milk yield 1
+* _**Milk 1**_
+* _**Milk 2**_
+* _**Milk 3**_
+* Days in milk
+* (Herd)
+* (Calving month)
 
 
 ## Fat yield
