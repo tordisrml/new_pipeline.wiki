@@ -13,6 +13,7 @@ This part of the program reads information about TDM files from control file. Th
 
 Program sorts the Huppa pedigree file for TDM data preparations. 
 
-### preptdm.f
+### [preptdm.f](https://github.com/tordisrml/new_pipeline/blob/main/preptdm_5.f)
+This Fortran program was written by Jón Hjalti Eiríksson. 
 
 
