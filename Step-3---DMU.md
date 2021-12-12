@@ -24,19 +24,115 @@ Data used is _tdm1.dat_. Columns in data are:
 * LP3
 * LP4
 * Wilmink
-* _**Milk 1**_
-* _**Milk 2**_
-* _**Milk 3**_
+* _**Milk yield 1**_
+* _**Milk yield 2**_
+* _**Milk yield 3**_
 * Days in milk
 * (Herd)
 * (Calving month)
+### Model description 
+Three trait model, see below for description of the first trait, milk 1:
 
+                                                Model description (detailed)
+                                                ----------------------------
+                  
+                                  Trait                         Model
+                                  --------   ---------------------------------------------------------------------
+                 Trait / effect :  mjolk1   = bu-ar + cac  + burdman + htd  + ID   + ID   + lp1  + lp2  +          
+                 Type           :  NOR        F       F      F         R      R      R      FR     FR              
+                 Input no.      :  R6         I2      I4     I5        I3     I1     I1     R1     R2              
+                 Random mat. no.:                                      1      2      3                             
+  
+                                              lp3  + lp4  + wil  + lp1(ID) +      lp1(ID) +                        
+                                              FR     FR     FR     RR             RR                               
+                                              R3     R4     R5     R1(I1)         R1(I1)                           
+                                                   2              3                                
+  
+                                              wil(ID) +      wil(ID) +      e                                      
+                                              RR             RR             R                                      
+                                              R5(I1)         R5(I1)                                                
+                                              2              3                                                     
+  
 
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  MY1    MY2    MY3
+            MY1  0.43   0.40   0.30
+            MY2  0.93   0.34   0.43
+            MY3  0.86   0.94   0.33
+  
 ## Fat yield
+Data used is _tdm2.dat_. Columns in data are:
+* Code ID
+* Herd * year * season 
+* Herd * test day * season 
+* Age at calving
+* Month of test day
+* LP1 (Legendre polynomials)
+* LP2
+* LP3
+* LP4
+* Wilmink
+* _**Fat yield 1**_
+* _**Fat yield 2**_
+* _**Fat yield 3**_
+* _**Protein yield 1**_
+* _**Protein yield 2**_
+* _**Protein yield 3**_
+* _**Fat % 1**_
+* _**Fat % 2**_
+* _**Fat % 3**_
+* _**Protein % 1**_
+* _**Protein % 2**_
+* _**Protein % 3**_
+* _**SCS 1**_
+* _**SCS 2**_
+* _**SCS 3**_
+* Days in milk
+* (Herd)
+* (Calving month)
+### Model description 
+Three trait model, see below for description of the first trait, milk 1:
 
+                                                Model description (detailed)
+                                                ----------------------------                                   
+  
+                                  Trait                         Model
+                                  --------   ---------------------------------------------------------------------
+                 Trait / effect :  FY1      = hyp  + cac  + burdman + htd  + ID   + ID   + lp1  + lp2  +           
+                 Type           :  NOR        F      F      F         R      R      R      FR     FR               
+                 Input no.      :  R6         I2     I4     I5        I3     I1     I1     R1     R2               
+                 Random mat. no.:                                     1      2      3                              
+  
+                                              lp3  + lp4  + wil  + lp1(ID) +      lp1(ID) +                        
+                                              FR     FR     FR     RR             RR                               
+                                              R3     R4     R5     R1(I1)         R1(I1)                           
+                                                                   2              3                                
+  
+                                              wil(ID) +      wil(ID) +      e                                      
+                                              RR             RR             R                                      
+                                              R5(I1)         R5(I1)                                                
+                                              2              3                                                     
+
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  FY1    FY2    FY3
+            FY1  0.39   0.39   0.28
+            FY2  0.92   0.32   0.44
+            FY3  0.86   0.92   0.36
 
 ## Protein yield
+Same as fat yield. 
 
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  PY1    PY2    PY3
+            PY1  0.41   0.44   0.30
+            PY2  0.94   0.35   0.48
+            PY3  0.87   0.95   0.36
 
 ## Fat % 
 
