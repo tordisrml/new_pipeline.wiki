@@ -221,6 +221,77 @@ Three trait model, see below for description of the first trait, scs 1:
 
 
 ## Fertility
+Breeding value estimation for all yield traits are based on research by Þórdís Þórarinsdóttir. Read more about it[here](https://www.sciencedirect.com/science/article/pii/S1871141321002365?via%3Dihub). 
+
+Data used is dmu_fertility.txt. Columns in data are:
+* Code ID
+* Herd * birth year
+* Herd * calving year 1 
+* Herd * calving year 2 
+* Herd * calving year 3
+* INS year * INS month h (heifers)
+* INS year * INS month 1 (lact 1)
+* INS year * INS month 2 (lact 2)
+* INS year * INS month 3 (lact 3)
+* Age at first INS
+* Age at calving 1
+* Age at calving 2
+* Age at calving 3
+* Technician of INS h
+* _**CRh**_
+* _**ICF1**_
+* _**ICF2**_
+* _**ICF3**_
+* _**IFL1**_
+* _**IFL2**_
+* _**IFL3**_
+
+A 7 trait model is used:
+                                              Model description (detailed)
+                                              ----------------------------                                                        
+  
+                                Trait                         Model
+                                --------   ---------------------------------------------------------------------
+               Trait / effect :  CRh      = H_BY + IYM0 + AGEi_h + tech_h + code_id + e                          
+               Type           :  NOR        F      F      F        F        R         R                          
+               Input no.      :  R1         I2     I6     I10      I14      I1                                   
+               Random mat. no.:                                             1                                    
+  
+  
+               Trait / effect :  ICF1     = HC1  + IYM1 + AGEc_1 + code_id + e                                   
+               Type           :  NOR        F      F      F        R         R                                   
+               Input no.      :  R2         I3     I7     I11      I1                                            
+               Random mat. no.:                                    1                                             
+  
+  
+               Trait / effect :  ICF2     = HC2  + IYM2 + AGEc_2 + code_id + e                                   
+               Type           :  NOR        F      F      F        R         R                                   
+               Input no.      :  R3         I4     I8     I12      I1                                            
+               Random mat. no.:                                    1                                             
+  
+  
+               Trait / effect :  ICF3     = HC3  + IYM3 + AGEc_3 + code_id + e                                   
+               Type           :  NOR        F      F      F        R         R                                   
+               Input no.      :  R4         I5     I9     I13      I1                                            
+               Random mat. no.:                                    1                                             
+  
+  
+               Trait / effect :  IFL1     = HC1  + IYM1 + AGEc_1 + code_id + e                                   
+               Type           :  NOR        F      F      F        R         R                                   
+               Input no.      :  R5         I3     I7     I11      I1                                            
+               Random mat. no.:                                    1                                             
+  
+  
+               Trait / effect :  IFL2     = HC2  + IYM2 + AGEc_2 + code_id + e                                   
+               Type           :  NOR        F      F      F        R         R                                   
+               Input no.      :  R6         I4     I8     I12      I1                                            
+               Random mat. no.:                                    1                                             
+
+### Heritability 
+         CRh 0.0167
+         CRh 0.0167
+         CRh 0.0167
+
 
 
 ## Conformation 
