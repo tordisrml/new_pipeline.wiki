@@ -9,6 +9,10 @@ DIR files and parameter files can be found [here](https://github.com/tordisrml/n
 
 An animal-model is used in all traits. Phantom group parents are used. Inbreeding is not used. 
 
+         Type of analyse              :  12 (BLUE & BLUP - DMU5)
+         Method for computation       :   2 (PRECOND. CONJUGATE GRADIENT)
+
+
 ## Milk yield
 Breeding value estimation for all yield traits are based on research by Jón Hjalti Eiríksson. Read more about it [here](https://ias.is/wp-content/uploads/2019/03/IAS-2019-1-JHEiriksson_ASigurdsson_GJohannesson_EEythorsdottir-002.pdf) and [here ](https://ias.is/wp-content/uploads/2019/09/IAS-2019-4-JEiriksson_ASigurdsson_GJohannesson_EEythors_31-41.pdf).
 A random regression (RR) test-day model is used for all yield traits. 
@@ -28,8 +32,8 @@ Data used is _tdm1.dat_. Columns in data are:
 * _**Milk yield 2**_
 * _**Milk yield 3**_
 * Days in milk
-* (Herd)
-* (Calving month)
+* Herd
+* Calving month
 ### Model description 
 Three trait model, see below for description of the first trait, milk 1:
 
@@ -38,7 +42,7 @@ Three trait model, see below for description of the first trait, milk 1:
                   
                                   Trait                         Model
                                   --------   ---------------------------------------------------------------------
-                 Trait / effect :  mjolk1   = bu-ar + cac  + burdman + htd  + ID   + ID   + lp1  + lp2  +          
+                 Trait / effect :  mjolk1   = bu-ar + cac  + tdmonth + htd  + ID   + ID   + lp1  + lp2  +          
                  Type           :  NOR        F       F      F         R      R      R      FR     FR              
                  Input no.      :  R6         I2      I4     I5        I3     I1     I1     R1     R2              
                  Random mat. no.:                                      1      2      3                             
@@ -90,17 +94,17 @@ Data used is _tdm2.dat_. Columns in data are:
 * _**SCS 2**_
 * _**SCS 3**_
 * Days in milk
-* (Herd)
-* (Calving month)
+* Herd
+* Calving month
 ### Model description 
-Three trait model, see below for description of the first trait, milk 1:
+Three trait model, see below for description of the first trait, fat yield 1:
 
                                                 Model description (detailed)
                                                 ----------------------------                                   
   
                                   Trait                         Model
                                   --------   ---------------------------------------------------------------------
-                 Trait / effect :  FY1      = hyp  + cac  + burdman + htd  + ID   + ID   + lp1  + lp2  +           
+                 Trait / effect :  FY1      = hys  + cac  + tdmonth + htds  + ID   + ID   + lp1  + lp2  +           
                  Type           :  NOR        F      F      F         R      R      R      FR     FR               
                  Input no.      :  R6         I2     I4     I5        I3     I1     I1     R1     R2               
                  Random mat. no.:                                     1      2      3                              
@@ -135,12 +139,85 @@ Heritability (diagonal), genetic correlation (below diagonal) and environmental 
             PY3  0.87   0.95   0.36
 
 ## Fat % 
+Data used is _tdm3.dat_. Columns in data are:
+* Code ID
+* Herd * year * season 
+* Herd * test day * season 
+* Age at calving
+* Month of test day
+* LP1 (Legendre polynomials)
+* LP2
+* LP3
+* LP4
+* Wilmink
+* _**Fat % 1**_
+* _**Fat % 2**_
+* _**Fat % 3**_
+* _**Protein % 1**_
+* _**Protein % 2**_
+* _**Protein % 3**_
+* Days in milk
+* Herd
+* Calving month
+### Model description 
+Three trait model, see below for description of the first trait, fat % 1:
 
+                                              Model description (detailed)
+                                              ----------------------------
+                                                                          
+                
+                                Trait                         Model
+                                --------   ---------------------------------------------------------------------
+               Trait / effect :  fp1      = hys  + cac  + tdmonth + htds  + ID   + ID   + lp1(hy) +               
+               Type           :  NOR        F      F      F         R      R      R      FR                      
+               Input no.      :  R6         I2     I4     I5        I3     I1     I1     R1(I2)                  
+               Random mat. no.:                                     1      2      3                              
+  
+                                            lp2(hy) +      lp3(hy) +      wil(hy) +      lp1(ID) +               
+                                            FR             FR             FR             RR                      
+                                            R2(I2)         R3(I2)         R5(I2)         R1(I1)                  
+                                                                                         2                       
+  
+                                            lp1(ID) +      lp2(ID) +      lp2(ID) +      lp3(ID) +               
+                                            RR             RR             RR             RR                      
+                                            R1(I1)         R2(I1)         R2(I1)         R3(I1)                  
+                                            3              2              3              2                       
+  
+                                            lp3(ID) +      lp4(ID) +      e                                      
+                                            RR             RR             R                                      
+                                            R3(I1)         R4(I1)                                                
+                                            3              3                                                     
 
 ## Protein %
-
+Same as fat %. 
 
 ## Somatic cell score
+tdm2.dat is used. 
+### Model description 
+Three trait model, see below for description of the first trait, scs 1:
+
+                                                Model description (detailed)
+                                                ----------------------------
+                                                            
+  
+                                  Trait                         Model
+                                  --------   ---------------------------------------------------------------------
+                 Trait / effect :  scs1     = hys  + cac  + burdman + htds  + ID   + ID   + lp1  + lp2  +           
+                 Type           :  NOR        F      F      F         R      R      R      FR     FR               
+                 Input no.      :  R18        I2     I4     I5        I3     I1     I1     R1     R2               
+                 Random mat. no.:                                     1      2      3                              
+  
+                                              lp3  + lp4  + wil  + lp1(ID) +      lp1(ID) +                        
+                                              FR     FR     FR     RR             RR                               
+                                              R3     R4     R5     R1(I1)         R1(I1)                           
+                                                                   2              3                                
+  
+                                              lp2(ID) +      lp2(ID) +      e                                      
+                                              RR             RR             R                                      
+                                              R2(I1)         R2(I1)                                                
+                                              2              3                                                     
+    
+
 
 
 ## Fertility
