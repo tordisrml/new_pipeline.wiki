@@ -299,7 +299,7 @@ A 7 trait model is used:
 
 
 ## Conformation 
-EBVs are estimated for 17 conformation traits. These traits have been used since 1994. Read more about it [http://www.landbunadur.is/landbunadur/wgsamvef.nsf/6d3d18e301de1f5e0025768c00561c33/eb0ed561d6790b1500256c300004364e?OpenDocument&Highlight=0,kynb%C3%B3tamat](here). 
+EBVs are estimated for 17 conformation traits. These traits have been used since 1994. Read more about it [here](http://www.landbunadur.is/landbunadur/wgsamvef.nsf/6d3d18e301de1f5e0025768c00561c33/eb0ed561d6790b1500256c300004364e?OpenDocument&Highlight=0,kynb%C3%B3tamat)
 
 Columns in data file are:
 * Code ID
@@ -339,6 +339,7 @@ EBVs for all traits are estimated in a single 17 trait DMU5 run: Model for all t
 
 ### Heritabilities
 New genetic parameters have been calculated since the publishing of the article above.
+
                   Boldýpt           0.19057       
                   Útlögur           0.17255       
                   Yfirlína          0.17499        
