@@ -138,7 +138,8 @@ Heritability (diagonal), genetic correlation (below diagonal) and environmental 
             PY2  0.94   0.35   0.48
             PY3  0.87   0.95   0.36
 
-## Fat % 
+## Fat %
+Genetic parameters estimated [here](https://www.rml.is/static/files/Nautgriparaekt/Fagrad/verkefni/innleiding_maelidagalikans_lokaskyrsla.pdf).
 Data used is _tdm3.dat_. Columns in data are:
 * Code ID
 * Herd * year * season 
@@ -186,10 +187,26 @@ Three trait model, see below for description of the first trait, fat % 1:
                                             lp3(ID) +      lp4(ID) +      e                                      
                                             RR             RR             R                                      
                                             R3(I1)         R4(I1)                                                
-                                            3              3                                                     
+
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  FP1    FP2    FP3
+            FP1  0.68   0.50   0.40
+            FP2  0.98   0.69   0.60
+            FP3  0.97   0.98   0.65
+                                              
 
 ## Protein %
 Same as fat %. 
+
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  PP1    PP2    PP3
+            PP1  0.76   0.33   0.34
+            PP2  0.97   0.70   0.36
+            PP3  0.95   0.98   0.70
 
 ## Somatic cell score
 tdm2.dat is used. 
@@ -217,6 +234,13 @@ Three trait model, see below for description of the first trait, scs 1:
                                               R2(I1)         R2(I1)                                                
                                               2              3                                                     
     
+### Heritability 
+Heritability (diagonal), genetic correlation (below diagonal) and environmental correlation (above diagonal) for whole lactation yields based on results of a test-day random regression model (from study mentioned above):
+
+                  SCS1   SCS2   SCS3
+            SCS1  0.23   0.36   0.21
+            SCS2  0.87   0.23   0.41
+            SCS3  0.70   0.85   0.21
 
 
 
