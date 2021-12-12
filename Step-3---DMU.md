@@ -221,7 +221,7 @@ Three trait model, see below for description of the first trait, scs 1:
 
 
 ## Fertility
-Breeding value estimation for all yield traits are based on research by Þórdís Þórarinsdóttir. Read more about it[here](https://www.sciencedirect.com/science/article/pii/S1871141321002365?via%3Dihub). 
+Breeding value estimation for fertility traits are based on research by Þórdís Þórarinsdóttir. Read more about it[here](https://www.sciencedirect.com/science/article/pii/S1871141321002365?via%3Dihub). 
 
 Data used is dmu_fertility.txt. Columns in data are:
 * Code ID
@@ -287,14 +287,96 @@ A 7 trait model is used:
                Input no.      :  R6         I4     I8     I12      I1                                            
                Random mat. no.:                                    1                                             
 
-### Heritability 
-         CRh 0.0167
-         CRh 0.0167
-         CRh 0.0167
-
+### Heritabilities
+         CRh  0.0167
+         ICF1 0.0546
+         ICF2 0.0809
+         ICF3 0.0436
+         IFL1 0.0245
+         IFL2 0.0170
+         IFL3 0.0250
 
 
 ## Conformation 
+EBVs are estimated for 17 conformation traits. These traits have been used since 1994. Read more about it [http://www.landbunadur.is/landbunadur/wgsamvef.nsf/6d3d18e301de1f5e0025768c00561c33/eb0ed561d6790b1500256c300004364e?OpenDocument&Highlight=0,kynb%C3%B3tamat](here). 
 
+Columns in data file are:
+* Code ID
+* Herd * judging date
+* Lactation
+* Age at calving date 1
+* Boldýpt
+* Útlögur
+* Yfirlína
+* Malarbreidd
+* Malahalli
+* Malabratti
+* Staða hækla hlið
+* Staða hækla aftan
+* Klaufhalli
+* Júgurfesta
+* Júgurband
+* Júgurdýpt
+* Spenalengd
+* Spenaþykkt
+* Spenastaða
+* Mjaltir
+* Skap
+
+EBVs for all traits are estimated in a single 17 trait DMU5 run: Model for all traits are the same, see sample below:
+                                               Model description (detailed)
+                                               ----------------------------
+                                                            
+  
+                                 Trait                         Model
+                                 --------   ---------------------------------------------------------------------
+                Trait / effect :  boldypt  = HdomsY + lact + AGEc_1 + code_id + e                                 
+                Type           :  NOR        F        F      F        R         R                                 
+                Input no.      :  R1         I2       I3     I4       I1                                          
+                Random mat. no.:                                      1                                         
+
+### Heritabilities
+New genetic parameters have been calculated since the publishing of the article above.
+         Boldýpt           0.19057       
+         Útlögur           0.17255       
+         Yfirlína          0.17499        
+         Malarbreidd       0.22980        
+         Malahalli         0.20442        
+         Malabratti        0.10723       
+         Staða hækla h.    0.09397      
+         Staða hækla a.    0.08747     
+         Klaufhalli        0.07116      
+         Júgurfesta        0.15144      
+         Júgurband         0.10794      
+         Júgurdýpt         0.19628       
+         Spenalengd        0.28260         
+         Spenaþykkt        0.23212       
+         Spenastaða        0.12083     
+         Mjaltir           0.24620   
+         Skap              0.13423 
 
 ## Rank order
+Columns in rank roder file:
+* Code ID
+* Year
+* Mjaltaröð
+* Gæðaröð
+
+                                          Model description (detailed)
+                                           ----------------------------                                               
+  
+                             Trait                         Model
+                  --------   ---------------------------------------------------------------------
+            Trait / effect :  mjaltaro = code_id + e                                                          
+            Type           :  NOR        R         R                                                          
+            Input no.      :  R1         I1                                                                   
+            Random mat. no.:             1                                                                    
+  
+            Trait / effect :  gaedarod = code_id + e                                                          
+            Type           :  NOR        R         R                                                          
+            Input no.      :  R2         I1                                                                   
+            Random mat. no.:             1                                                                    
+
+### Heritabilities
+         Mjtaltaröð 0.167
+         Gæðaröð    0.167
