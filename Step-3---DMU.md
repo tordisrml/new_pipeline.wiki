@@ -247,8 +247,9 @@ Data used is dmu_fertility.txt. Columns in data are:
 * _**IFL3**_
 
 A 7 trait model is used:
-                                              Model description (detailed)
-                                              ----------------------------                                                        
+
+                                                       Model description (detailed)
+                                                       ----------------------------                                                        
   
                                 Trait                         Model
                                 --------   ---------------------------------------------------------------------
@@ -324,8 +325,9 @@ Columns in data file are:
 * Skap
 
 EBVs for all traits are estimated in a single 17 trait DMU5 run: Model for all traits are the same, see sample below:
-                                               Model description (detailed)
-                                               ----------------------------
+
+                                                        Model description (detailed)
+                                                        ----------------------------
                                                             
   
                                  Trait                         Model
@@ -337,23 +339,23 @@ EBVs for all traits are estimated in a single 17 trait DMU5 run: Model for all t
 
 ### Heritabilities
 New genetic parameters have been calculated since the publishing of the article above.
-         Boldýpt           0.19057       
-         Útlögur           0.17255       
-         Yfirlína          0.17499        
-         Malarbreidd       0.22980        
-         Malahalli         0.20442        
-         Malabratti        0.10723       
-         Staða hækla h.    0.09397      
-         Staða hækla a.    0.08747     
-         Klaufhalli        0.07116      
-         Júgurfesta        0.15144      
-         Júgurband         0.10794      
-         Júgurdýpt         0.19628       
-         Spenalengd        0.28260         
-         Spenaþykkt        0.23212       
-         Spenastaða        0.12083     
-         Mjaltir           0.24620   
-         Skap              0.13423 
+                  Boldýpt           0.19057       
+                  Útlögur           0.17255       
+                  Yfirlína          0.17499        
+                  Malarbreidd       0.22980        
+                  Malahalli         0.20442        
+                  Malabratti        0.10723       
+                  Staða hækla h.    0.09397      
+                  Staða hækla a.    0.08747     
+                  Klaufhalli        0.07116      
+                  Júgurfesta        0.15144      
+                  Júgurband         0.10794      
+                  Júgurdýpt         0.19628       
+                  Spenalengd        0.28260         
+                  Spenaþykkt        0.23212       
+                  Spenastaða        0.12083     
+                  Mjaltir           0.24620   
+                  Skap              0.13423 
 
 ## Rank order
 Columns in rank roder file:
