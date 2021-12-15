@@ -8,7 +8,10 @@ Also at the start of the program a few variables are defined as 0 or 1. This tur
 ## [control.txt](https://github.com/tordisrml/new_pipeline/blob/main/control.txt)
 The program needs this text file to run. The program reads information about the data and the data preparation from the file. The control file is supposed to be edited befor each breeding value run (the program itself should not need to be edited). 
 
-## Part 1 - preptdm
+## Part 1 - DMU preparations
+If variable prepfordmu is set to 1 program creates a new folder for current DMU run. Program then copies all dir and parameter files into separate trait files along with dmu1.sh and dmu5.sh. 
+
+## Part 2 - preptdm
 This part of the program reads information about TDM files from control file. The main TDM file is needed as well as new additional TDM data. Program combines the two files. 
 
 Program sorts the Huppa pedigree file for TDM data preparations. 
@@ -27,10 +30,10 @@ Program writes data to 3 files used in DMU
 
 **radnrkodi** is used to get new IDs for all other trait files. **dmuped.txt** is used in all DMU runs. 
  
-## Part 2 
+## Part 3 
 All information about name of data files and columns in data should be here. Information about input data and output data. Some information is read from control file. 
 
-## Part 3 
+## Part 4
 Starts with program reading radnrkodi. 
 
 All data created for DMU is put into the same file **dmu_data**
@@ -50,9 +53,6 @@ If confdmu variable is set to 1, program creates a file for DMU conformation bre
 
 ### rankorderdmu
 If rankorderdmu variable is set to 1, program creates a file for DMU rank order breeding values estimation (Mjaltaröð and Gæðaröð. Program reads data file. Data is weird and python cannot distinguish some columns. Rows are read in as 1 string and the 3 columns needed are read from string: **ID, mjaltaröð, gæðaröð**. Radnrkodi is used to get new IDs and a file for DMU is written. 
-
-## Part 4 - DMU preparations
-If variable prepfordmu is set to 1 program creates a new folder for current DMU run. Program then copies all dir and parameter files into separate trait files along with dmu1.sh and dmu5.sh. 
 
 ## Part 5 - Plotting TDM data
 If plottdm variable is set to 1 program takes tdm1.dat file and plots milk yield data. TD milk yield per lactation is summed for each cow and mean yield per lactation for each birth year is plotted. This is to check if TDM data looks OK. 
