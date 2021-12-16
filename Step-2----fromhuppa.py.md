@@ -56,3 +56,6 @@ If rankorderdmu variable is set to 1, program creates a file for DMU rank order 
 
 ## Part 5 - Plotting TDM data
 If plottdm variable is set to 1 program takes tdm1.dat file and plots milk yield data. TD milk yield per lactation is summed for each cow and mean yield per lactation for each birth year is plotted. This is to check if TDM data looks OK. 
+
+## Part 5 - Preparing for accuracy calculations for TDM
+This parts copies the accuracy Fortran programs from JHE and AS to the current year dmu_data directory. Program also compiles but does not run the 3 Fortran programs. That must be done manually. 
