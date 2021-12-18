@@ -14,5 +14,4 @@ This wiki describes the data collected from Huppa, the programs that prepare the
 3. All parameter files should be in a directory called _**"dir"**_ in program directory. No editing should be necessary in dir files. 
 4. Run **_"1fromhuppa.py_"**. All options in top of program should be set to 1. Check terminal to make sure gfortran has compiled preptdm.f program!
 5. Wait for 1fromhuppa.py to finish all its tasks. Check TDM figure when finished to see if tdm data looks OK. If you want to see figures on screen you must install and launch Xming. 
-6. Running DMU. Go to all DMU trait maps and run first "sudo bash dmu1.sh", wait for it to finish and then run "sudo bash dmu5.sh". It is possible to run all DMU estimations at the same time. They take 5 minutes (rank order) to 10 hours (conformation) to run.  
-7. At some point before running final program you must go to directory dmu_data and run the three Fortran accuracy programs for TDM. To run type "./acc1" in terminal. First program takes some minutes. Then run "./acc2" and then "./acc2fr".
+6. Running DMU. Go to all DMU trait maps and run first "sudo bash dmu1.sh", wait for it to finish and then run "sudo bash dmu5.sh". It is possible to run all DMU estimations at the same time. They take 5 minutes (rank order) to 10 hours (conformation) to run.
