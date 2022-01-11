@@ -54,6 +54,9 @@ If confdmu variable is set to 1, program creates a file for DMU conformation bre
 ### rankorderdmu
 If rankorderdmu variable is set to 1, program creates a file for DMU rank order breeding values estimation (Mjaltaröð and Gæðaröð. Program reads data file. Data is weird and python cannot distinguish some columns. Rows are read in as 1 string and the 3 columns needed are read from string: **ID, mjaltaröð, gæðaröð**. Radnrkodi is used to get new IDs and a file for DMU is written. 
 
+### longdmu
+If longdmu variable is set to 1, program created a file for DMU longecity breeding value estimation. 
+
 ## Part 5 - Plotting TDM data
 If plottdm variable is set to 1 program takes tdm1.dat file and plots milk yield data. TD milk yield per lactation is summed for each cow and mean yield per lactation for each birth year is plotted. This is to check if TDM data looks OK. 
 
